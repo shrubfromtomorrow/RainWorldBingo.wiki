@@ -1,0 +1,2 @@
+### Parameters
+amount : int
