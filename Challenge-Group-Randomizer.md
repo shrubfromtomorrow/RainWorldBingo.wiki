@@ -1,10 +1,10 @@
-Challenge Group randomizers take an array of $`n`$ pairs `challenge randomizer/weight` (possibly other groups) identified by their surrounding braces.<br>
+Challenge Group randomizers take an array of $`n`$ pairs `challenge randomizer/weight` (possibly other groups) identified by their surrounding braces.  
 They choose one randomizer $`randomizer_k`$ with a probability $`p`$ such that
 ```math
 p = {weight_k \over \sum_{i=1}^n weight_i}
 ```
-and return whatever this randomizer returns.<br>
-Weights support the decaying weight syntax.<br>
+and return whatever this randomizer returns.  
+Weights support the decaying weight syntax.
 ### Syntax
 General:
 ```
