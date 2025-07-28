@@ -1,0 +1,31 @@
+# Randomizer Profiles
+Randomizer profiles are files containing all the information needed for the mod to generate random goals. They obey a somewhat lax syntax but should allow you to make somewhat advanced generation rules.
+## How it works
+A profile is one root-level ChallengeGroup randomizer, and however many pairs of subrandomizer/weight you like within that. These subrandomizers can be specific challenge randomizers or other groups, and you can nest them practically as much as you like.
+### General Syntax
+The syntax for a randomizer is `{<Type> : <OptionalName> <Content>}` where content is specific to each randomizer.<br>
+The syntax for a simple weight is just that weight as an integer. For decaying weights (weights that change whenever the associated item is randomly selected), the syntax is `[<weight1>, <weight2>, ...]`. The brackets are optional, but recommended for clarity.<br>
+For specific challenge randomizers, `<Content>` is a list of `<variable_name>-<Randomizer>` where `<Randomizer>` has to be of appropriate type for the associated variable.<br>
+For example, here is a simple unnamed weighted randomizer that will generate a GreenNeuronChallenge a maximum of one time and with a 60% probability to require delivering to moon :<br>
+```
+{GreenNeuron:
+	moon-{Bool: 0.60}
+}[1, 0]
+```
+### Named Randomizers
+Randomizer names can be used to avoid repeating recurring randomizers. Randomizers are classified in 4 categories by their names.<br>
+The first category and simplest to understand is `Unnamed`. Such randomizer are created by leaving their `<OptionalName>` empty, it requires its `<Content>` to be filled and cannot be reused.<br>
+The second category is `New Name`. Created by giving it an `<OptionalName>` that has not been used earlier in the file, it requires its `<Content>` to be filled and can be reused by the last two categories.<br>
+The third category is `Copy`. Created by giving it an `<OptionalName>` that already exists. Its `<Content>` will be ignored and instead copied from the first randomizer with that name, creating a new independent copy.<br>
+The fourth and final category is `Reference`. Created by giving it an `<OptionalName>` that already exists, preceded by a `~`. Its `<Content>`will be ignored because no new randomizer is created, it instead points to the first randomizer with that name, and as such they share weights decay.
+## List of all randomizer types
+### boolean
+WIP
+### integer
+WIP
+### string
+WIP
+### generic challenge
+WIP
+### specific challenge
+WIP
