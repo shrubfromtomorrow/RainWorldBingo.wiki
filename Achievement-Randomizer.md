@@ -1,2 +1,2 @@
 ### Parameters
-passage : String
+passage : string
