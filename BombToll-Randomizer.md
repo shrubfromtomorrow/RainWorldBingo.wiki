@@ -1,3 +1,3 @@
 ### Parameters
-pass : bool
+pass : bool<br>
 roomName : string
