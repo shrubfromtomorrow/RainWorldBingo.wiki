@@ -19,13 +19,13 @@ The second category is `New Name`. Created by giving it an `<OptionalName>` that
 The third category is `Copy`. Created by giving it an `<OptionalName>` that already exists. Its `<Content>` will be ignored and instead copied from the first randomizer with that name, creating a new independent copy.<br>
 The fourth and final category is `Reference`. Created by giving it an `<OptionalName>` that already exists, preceded by a `~`. Its `<Content>`will be ignored because no new randomizer is created, it instead points to the first randomizer with that name, and as such they share weights decay.
 ## List of all randomizer types
-### boolean
-WIP
-### integer
-WIP
-### string
-WIP
-### generic challenge
-WIP
-### specific challenge
+### Boolean
+[Bool](https://github.com/Gzethicus/BingoMode/wiki/Bool-Randomizer)
+### Integer
+[Range](https://github.com/Gzethicus/BingoMode/wiki/Range-Randomizer)
+### String
+[String](https://github.com/Gzethicus/BingoMode/wiki/String-Randomizer)
+### Generic challenge
+[Challenge Group](https://github.com/Gzethicus/BingoMode/wiki/Challenge-Group-Randomizer)
+### Specific challenge
 WIP
