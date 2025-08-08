@@ -71,48 +71,172 @@ passage : string
 #### Parameters
 region : string<br>
 required : int
-[BombToll](./BombToll-Randomizer)  
-[Broadcast](./Broadcast-Randomizer)  
-[CollectPearl](./CollectPearl-Randomizer)  
-[Craft](./Craft-Randomizer)  
-[CreatureGate](./CreatureGate-Randomizer)  
-[CycleScore](./CycleScore-Randomizer)  
-[Damage](./Damage-Randomizer)  
-[Depths](./Depths-Randomizer)  
-[DodgeLeviathan](./DodgeLeviathan-Randomizer)  
-[DodgeNoot](./DodgeNoot-Randomizer)  
-[DontKill](./DontKill-Randomizer)  
-[DontUseItem](./DontUseItem-Randomizer)  
-[Eat](./Eat-Randomizer)  
-[Echo](./Echo-Randomizer)  
-[EnterRegion](./EnterRegion-Randomizer)  
-[EnterRegionFrom](./EnterRegionFrom-Randomizer)  
-[GlobalScore](./GlobalScore-Randomizer)  
-[GourmandCrush](./GourmandCrush-Randomizer)  
-[GreenNeuron](./GreenNeuron-Randomizer)  
-[HatchNoodle](./HatchNoodle-Randomizer)  
-[Hell](./Hell-Randomizer)  
-[ItemHoard](./ItemHoard-Randomizer)  
-[Iterator](./Iterator-Randomizer)  
-[KarmaFlower](./KarmaFlower-Randomizer)  
-[Kill](./Kill-Randomizer)  
-[MaulTypes](./MaulTypes-Randomizer)  
-[MaulX](./MaulX-Randomizer)  
-[MoonCloak](./MoonCloak-Randomizer)  
-[NeuronDelivery](./NeuronDelivery-Randomizer)  
-[NoNeedleTrading](./NoNeedleTrading-Randomizer)  
-[NoRegion](./NoRegion-Randomizer)  
-[PearlDelivery](./PearlDelivery-Randomizer)  
-[PearlHoard](./PearlHoard-Randomizer)  
-[Pin](./Pin-Randomizer)  
-[Popcorn](./Popcorn-Randomizer)  
-[RivCell](./RivCell-Randomizer)  
-[SaintDelivery](./SaintDelivery-Randomizer)  
-[SaintPopcorn](./SaintPopcorn-Randomizer)  
-[Steal](./Steal-Randomizer)  
-[Tame](./Tame-Randomizer)  
-[Trade](./Trade-Randomizer)  
-[TradeTraded](./TradeTraded-Randomizer)  
-[Transport](./Transport-Randomizer)  
-[Unlock](./Unlock-Randomizer)  
-[Vista](./Vista-Randomizer)  
+### BombToll
+#### Parameters
+pass : bool<br>
+roomName : string
+### Broadcast
+#### Parameters
+chatLog : string
+### CollectPearl
+#### Parameters
+pearl : string<br>
+amount : int<br>
+specific : bool
+### Craft
+#### Parameters
+craftee : string<br>
+amount : int
+### CreatureGate
+#### Parameters
+amount : int<br>
+crit : string
+### CycleScore
+#### Parameters
+target : int
+### Damage
+#### Parameters
+weapon : string<br>
+victim : string<br>
+amount : int<br>
+inOneCycle : bool<br>
+region : string
+### Depths
+#### Parameters
+crit : string
+### DodgeLeviathan
+#### Parameters
+none 
+### DodgeNoot
+#### Parameters
+amount : int 
+### DontKill
+#### Parameters
+victim : string
+### DontUseItem
+#### Parameters
+item : string
+### Eat
+#### Parameters
+foodType : string<br>
+amountRequired : int
+### Echo
+#### Parameters
+ghost : string<br>
+starve : bool<br>
+specific : bool<br>
+amount : int
+### EnterRegion
+#### Parameters
+region : string
+### EnterRegionFrom
+#### Parameters
+from : string<br>
+to : string 
+### GlobalScore
+#### Parameters
+target : int
+### GourmandCrush
+#### Parameters
+amount : int
+### GreenNeuron
+#### Parameters
+moon : bool
+### HatchNoodle
+#### Parameters
+amount : int<br>
+atOnce : bool
+### Hell
+#### Parameters
+amount : int
+### ItemHoard
+#### Parameters
+target : string<br>
+amount : int<br>
+anyShelter : bool<br>
+region : string
+### Iterator
+#### Parameters
+moon : bool
+### KarmaFlower
+#### Parameters
+amount : int
+### Kill
+#### Parameters
+crit : string<br>
+weapon : string<br>
+amount : int<br>
+region : string<br>
+deathPit : bool<br>
+starve : bool<br>
+oneCycle : bool
+### MaulTypes
+#### Parameters
+amount : int
+### MaulX
+#### Parameters
+amount : int
+### MoonCloak
+#### Parameters
+deliver : bool
+### NeuronDelivery
+#### Parameters
+neurons : int
+### NoNeedleTrading
+#### Parameters
+none
+### NoRegion
+#### Parameters
+region : string
+### PearlDelivery
+#### Parameters
+region : string
+### PearlHoard
+#### Parameters
+common : bool<br>
+region : string<br>
+amount : int
+### Pin
+#### Parameters
+target : int<br>
+region : string<br>
+crit : string
+### Popcorn
+#### Parameters
+amount : int 
+### RivCell
+#### Parameters
+none
+### SaintDelivery
+#### Parameters
+none
+### SaintPopcorn
+#### Parameters
+amount : int
+### Steal
+#### Parameters
+amount : int  
+toll : bool  
+subject : string
+### Tame
+#### Parameters
+crit : string  
+amount : int  
+specific : bool
+### Trade
+#### Parameters
+amount : int
+### TradeTraded
+#### Parameters
+amount : int
+### Transport
+#### Parameters
+from : string  
+to : string  
+crit : string
+### Unlock
+#### Parameters
+unlock : string
+### Vista
+#### Parameters
+room : string
