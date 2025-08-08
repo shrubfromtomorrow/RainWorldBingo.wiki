@@ -1,4 +1,27 @@
 # Randomizer Types
+## ChallengeGroup
+Challenge Group randomizers take an array of $`n`$ pairs `challenge randomizer/weight` (possibly other groups) identified by their surrounding braces.  
+They choose one randomizer $`randomizer_k`$ with a probability $`p`$ such that
+```math
+p = {weight_k \over \sum_{i=1}^n weight_i}
+```
+and return whatever this randomizer returns.  
+Weights support the decaying weight syntax.
+### Syntax
+General:
+```
+{ChallengeGroup:<OptionalName> {Randomizer1}<weight1>{Randomizer2}<weight2>...}
+```
+Example:
+```
+{ChallengeGroup:myName
+	{DodgeLeviathan:
+	}[1,0]
+	{GreenNeuron:
+		moon-{Bool: 0.1}
+	}1
+}
+```
 ## Boolean
 Bool randomizers take one parameter $`p`$ such that $`0.0 \leq p \leq 1.0`$.  
 They return `true` with a probability $`p`$ or `false` with a probability $`1-p`$.  
@@ -13,6 +36,18 @@ Example:
 {Bool:myName 0.1}
 ```
 ## Integer
+Range randomizers take two integer parameters $`min, max`$. They do not require $`min \leq max`$, but it is encouraged to follow this practice. For the rest of this article, we will assume this inequality is true.  
+They return a random integer $`n`$ such that $`min \leq n \leq max`$ following a uniform distribution.  
+### Syntax
+General:
+```
+{Range:<OptionalName> <min>, <max>
+```
+Example:
+```
+{Range:Nice 6,9}
+```
+## Range
 Range randomizers take two integer parameters $`min, max`$. They do not require $`min \leq max`$, but it is encouraged to follow this practice. For the rest of this article, we will assume this inequality is true.  
 They return a random integer $`n`$ such that $`min \leq n \leq max`$ following a uniform distribution.  
 ### Syntax

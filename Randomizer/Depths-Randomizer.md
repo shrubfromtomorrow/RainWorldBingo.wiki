@@ -1,2 +1,0 @@
-### Parameters
-crit : string

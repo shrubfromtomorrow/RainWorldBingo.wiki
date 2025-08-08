@@ -1,2 +1,0 @@
-### Parameters
-amount : int

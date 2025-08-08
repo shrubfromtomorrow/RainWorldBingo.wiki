@@ -1,2 +1,0 @@
-### Parameters
-neurons : int
