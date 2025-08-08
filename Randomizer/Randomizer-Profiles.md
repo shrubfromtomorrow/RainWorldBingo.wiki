@@ -37,7 +37,7 @@ When referring to :
 Bool randomizers take one parameter $`p`$ such that $`0.0 \leq p \leq 1.0`$.  
 They return `true` with a probability $`p`$ or `false` with a probability $`1-p`$.  
 The leading 0 is required for probabilities $`p < 1`$. Otherwise, it will default to a probability $`p=0`$.
-#### Syntax
+**Syntax**
 General:
 ```
 {Bool:<OptionalName> <p>}
@@ -49,7 +49,7 @@ Example:
 ### Integer
 Range randomizers take two integer parameters $`min, max`$. They do not require $`min \leq max`$, but it is encouraged to follow this practice. For the rest of this article, we will assume this inequality is true.  
 They return a random integer $`n`$ such that $`min \leq n \leq max`$ following a uniform distribution.  
-#### Syntax
+**Syntax**
 General:
 ```
 {Range:<OptionalName> <min>, <max>
@@ -65,7 +65,7 @@ They return one of the strings $`string_k`$ with a probability $`p`$ such that
 p = {weight_k \over \sum_{i=1}^n weight_i}
 ```
 Weights support the decaying weight syntax.
-#### Syntax
+**Syntax**
 General:
 ```
 {String:<OptionalName> [<string1>:<weight1>, ...]}
@@ -82,7 +82,7 @@ p = {weight_k \over \sum_{i=1}^n weight_i}
 ```
 and return whatever this randomizer returns.  
 Weights support the decaying weight syntax.
-#### Syntax
+**Syntax**
 General:
 ```
 {ChallengeGroup:<OptionalName> {Randomizer1}<weight1>{Randomizer2}<weight2>...}
