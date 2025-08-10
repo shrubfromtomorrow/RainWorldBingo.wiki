@@ -1,4 +1,4 @@
-# Challenges
+# Challenges (WIP)
 There are currently 48 unique challenges in bingo mode. Below is each challenge, a brief description of it, and the completion/progress criteria.
 
 ## Achievement (Obtaining passages)
