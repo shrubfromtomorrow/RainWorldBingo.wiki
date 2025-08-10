@@ -4,7 +4,7 @@ Randomizer profiles are files containing all the information needed for the mod 
 Click [here](./Randomizer-Types) for information on all randomizer types
 
 ## How it works
-A profile is one root-level [ChallengeGroup](./Randomizer-Types#challengegroup) randomizer, and however many pairs of subrandomizer/weight you like within that. These subrandomizers can be [specific challenge randomizers](#specific-challenge) or other groups, and you can nest them practically as much as you like.
+A profile is one root-level [ChallengeGroup](./Randomizer-Types#challengegroup) randomizer, and however many pairs of subrandomizer/weight you like within that. These subrandomizers can be [specific challenge randomizers](./Randomizer-Types#specific-challenges) or other groups, and you can nest them practically as much as you like.
 
 ### General Syntax
 The syntax for a randomizer is `{<Type> : <OptionalName> <Content>}` where content is specific to each randomizer.  
