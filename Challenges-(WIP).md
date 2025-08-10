@@ -1,4 +1,4 @@
-There are currently 48 unique challenges in bingo mode. Below is each challenge, a brief description of it, and the completion/progress criteria.
+There are currently 48 unique challenges in bingo mode. Below is each challenge, a brief description of it, and the completion/progression criteria.
 
 # Achievement (Obtaining passages)
 This goal requires obtaining passages; it completes when the selected passage is obtained.
