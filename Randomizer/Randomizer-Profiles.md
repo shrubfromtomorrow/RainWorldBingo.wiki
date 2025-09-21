@@ -1,5 +1,5 @@
 # Randomizer Profiles
-Randomizer profiles are files containing all the information needed for the mod to generate random goals. They obey a somewhat lax syntax but should allow you to make somewhat advanced generation rules.
+Randomizer profiles allow advanced bingo board creators to tap into and control the randomness regarding goal creation as well as the values inside those goals. <br/>Randomizer profiles are optionally created text files (located at `/Users/{user}/AppData/LocalLow/Videocult/Rain World/Bingo/RandomizerProfiles/`) containing all the information needed for the mod to generate random goals. They obey a somewhat lax syntax but should allow you to make somewhat advanced generation rules.
 
 Click [here](./Randomizer-Types) for information on all randomizer types
 
