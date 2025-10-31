@@ -25,3 +25,42 @@ The best place to start development is by creating a challenge of your own, whic
 
 
 ## Challenge Development
+
+Let's start with an example: `BingoDodgeNootChallenge.cs`. 
+
+All challenges are contained in `BingoChallenges/`. All of these challenges are also inside the `BingoMode.BingoChallenges` namespace, as you can see near the top of `DodgeNoot`. After the namespace is the using declaration for `ChallengeHooks`, regardless of if your challenge does any hooking, you will want this to simplify `SettingBox` declarations.
+At the start of most (if not all) challenges is a `Randomizer` class. We'll skip this for now because it's not really my territory and not necessary for creating a challenge. 
+
+Below the Randomizer you will see the actual class declaration for the challenge. Every Bingo challenge is a child of the `BingoChallenge` class which you can find the source for in `BingoChallenge.cs` alongside every other challenge (`BingoChallenge` is itself also a child of `Challenge`, the challenge class that Expedition creates).
+
+Each challenge is made up of a few fields that hold data pertaining to the challenge instance or a configurable `SettingBox<T>` that is exposed for user to configure in the board creation stage (and also holds challenge data), as well as many functions that are either overrides of `Expedition.Challenge` or `BingoChallenge`.
+
+### Fields
+`DodgeNoot` has only two fields, an `amount` and a tracker for the `current` dodges. `amount` is a variable that users should be able to control when creating a new board and so rather than being a simple `int`, it is an `int` wrapped in a `SettingBox`.
+
+If we take the most extreme example of this field type separation, we can use `BingoKillChallenge.cs`. `Kill` has the most modifiers of any challenge and so has many many `SettingBox` fields of different types. There's the `crit`, or creature, that is a configurable `string`, the `amount`, and `int` similar to `DodgeNoot`, and several `bool`s for if the goal needs to be completed in `oneCycle` or by `deathPit`. 
+You can see the non-`SettingBox` field in `Kill` is the `current` kills, just like `DodgeNoot`. In an ideal world, anything relating to the conditions for completing the challenge should be a `SettingBox` and only progression should be tracked in primitive fields.
+
+One final example I want to pull from to illustrate fields is in `BingoEchoChallenge.cs`:
+In addition to the `current` tracker as well as the standard configurables, there is a `List<string>` that is not configurable. This `List` tracks the collected echoes so far in the challenge instance and acts much in a similar way to `current` as it can be used to determine goal progress within that challenge. Other, more complex, datatypes can be used here as well, if you need to always have an existing list of something and need to correlate another piece of data with it, you might declare a `Dictionary`, or any other kind of collection.
+
+In general, these fields are where you keep progression data for this specific challenge as well as information that inhibits progression for some criteria.
+
+### Constructing
+After you've defined your fields, you need to initiate all of your blank fields.
+Looking into `DodgeNoot` again, you can see an incredibly simple constructor:
+```C#
+public BingoDodgeNootChallenge()
+{
+	amount = new(0, "Amount", 0);
+}
+```
+Here we are creating a blank `SettingBox` (the source for this can be found at the top of `ChallengeHooks.cs`). 
+This uses fancy new C# language things and is just a compressed version of `amount = new SettingBox(0, "Amount", 0);` if that helps comprehension at all.
+
+The first field is the value by default, since we want this to be our empty `amount`, it would be set to 0, you can imagine doing the same for any primitive and using an empty `string` for any `string`. The next field is the name of the `SettingBox`, this is the user visible name for this configurable so name it appropriately. Finally we set the index, I do not believe this has any bearing on anything in Bingo, but by convention try to increment it by one for each field.
+
+If you have any other datatypes in your fields, make sure to initialize them to their empty defaults. I don't set `current` to 0 in `DodgeNoot` because that's what an `int` is by default but it's always good practice to do so.
+
+### Description
+
