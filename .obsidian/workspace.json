@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Development/Development.md",
+                "file": "Home.md",
                 "mode": "source",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
-              "title": "Development"
+              "title": "Home"
             }
           }
         ]
@@ -171,6 +171,8 @@
   },
   "active": "2f3da19c19f19fdf",
   "lastOpenFiles": [
-    "Challenges/Challenges-(WIP).md"
+    "Challenges/Challenges.md",
+    "Home.md",
+    "Development/Development.md"
   ]
 }
