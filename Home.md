@@ -14,6 +14,10 @@ DrekiOrmur - Moon Cloak original goal
 [Sigma](https://www.youtube.com/@Sigmanins) - ideation for all things Watcher related  
 
 **Assets**  
+Bingo 7 Cutscene  
+Art - Northflowo (https://www.youtube.com/channel/UCmyVfmItO8zVuV6gZC_1zkA)  
+Music - Kdev (https://bsky.app/profile/kdeveloper.bsky.social)  
+
 Ripple mode sleep scenes:  
 Rivulet - [me lang](https://bsky.app/profile/cel240.bsky.social)  
 Artificer - [Speoyt](https://www.instagram.com/cafecarrrr)  
